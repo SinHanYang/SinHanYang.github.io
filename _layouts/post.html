@@ -38,8 +38,8 @@ layout: default
     </p>
   </header>
 
-  <article class="post-content">
-    {{ content }}
+  <article class="post-content {% if page.center_h1 %}center-h1{% endif %}">
+  {{ content }}
   </article>
 
   {%- if site.disqus_shortname and page.comments -%}
