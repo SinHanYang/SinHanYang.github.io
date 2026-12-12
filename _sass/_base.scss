@@ -625,3 +625,17 @@ html.transition *:after {
     }
   }
 }
+
+.blog-table {
+  border-collapse: collapse;
+  border: none;
+
+  td {
+    border: none !important;
+    padding: 0.4rem 1.5rem 0.4rem 0;
+  }
+
+  tr {
+    border: none !important;
+  }
+}
