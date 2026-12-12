@@ -4,7 +4,7 @@ title: blog
 permalink: blog
 description: 
 nav: true
-order: 3
+order: 1
 ---
 
 {% for post in site.posts %}
