@@ -3,7 +3,7 @@ layout: page
 permalink: /assets/pdf/CV.pdf
 title: cv
 nav: true
-order: 2
+nav_order: 2
 ---
 <!-- <a href="/assets/pdf/cv.pdf" download>Download resume</a>
 
