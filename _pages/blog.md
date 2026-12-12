@@ -8,8 +8,8 @@ nav_order: 3
 
 <div>
   {% for post in site.posts %}
-    <div style="display: flex; align-items: baseline; margin-bottom: 0.5rem;">
-      <span style="flex: 0 0 140px; padding-right: 1.5rem; white-space: nowrap;">
+    <div style="display: grid; grid-template-columns: 140px 1fr; column-gap: 1.5rem; align-items: baseline; margin-bottom: 0.5rem;">
+      <span style="white-space: nowrap;">
         {{ post.date | date: "%B %-d, %Y" }}
       </span>
       <span>
