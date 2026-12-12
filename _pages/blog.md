@@ -7,19 +7,25 @@ nav: true
 nav_order: 3
 ---
 
-{% for post in site.posts %}
-<tr>
-  <th scope="row">{{ post.date | date: "%b %-d, %Y" }}</th>
-  <td>
-    {% if post.external_link %}
-      <a href="{{ post.external_link }}" target="_blank" rel="noopener noreferrer">
-        {{ post.title }}
-      </a>
-    {% else %}
-      <a class="post-link" href="{{ post.url | relative_url }}">
-        {{ post.title }}
-      </a>
-    {% endif %}
-  </td>
-</tr>
-{% endfor %}
+<table class="table">
+  <tbody>
+    {% for post in site.posts %}
+    <tr>
+      <td style="white-space: nowrap; width: 140px; padding-right: 1.5rem;">
+        {{ post.date | date: "%B %-d, %Y" }}
+      </td>
+      <td>
+        {% if post.external_link %}
+          <a href="{{ post.external_link }}" target="_blank" rel="noopener noreferrer">
+            {{ post.title }}
+          </a>
+        {% else %}
+          <a href="{{ post.url | relative_url }}">
+            {{ post.title }}
+          </a>
+        {% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
