@@ -15,9 +15,11 @@ hr {
 table {
   td, th {
     color: var(--global-text-color);
-  }
-  td {
     font-size: 1rem;
+  }
+  th {
+    font-weight: bold;
+    white-space: nowrap;
   }
 }
 
@@ -630,19 +632,24 @@ html.transition *:after {
 
 .blog-post-title {
   font-family: Palatino, serif;
-  font-weight: 400;
+  font-weight: 500;
+}
+
+.post-content strong,
+.post-content b {
+  font-weight: 600;
 }
 
 .post-content {
   font-family: Palatino, serif;
-  font-size: 1.15rem;
-  font-weight: 150;
+  font-size: 1rem;
+  font-weight: 300;
   line-height: 1.7;
   color: #555;
 }
 
 .post-content p {
-  font-weight: 150;
+  font-weight: 300;
   margin-bottom: 1.2em;
 }
 
